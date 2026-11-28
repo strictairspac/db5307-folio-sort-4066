@@ -12,3 +12,14 @@ class Status(StrEnum):
     RUNNING = 'running'
     COMPLETE = 'complete'
     FAILED = 'failed'
+    ABORTED = 'aborted'
+
+
+class CaseStatus(StrEnum):
+    ACTIVE = 'active'
+    WITHDRAWN = 'withdrawn'
+
+
+class CredentialStatus(StrEnum):
+    ISSUED = 'issued'
+    EXPIRED = 'expired'
